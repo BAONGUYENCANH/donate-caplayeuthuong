@@ -1252,31 +1252,127 @@ body {
   justify-content: flex-end;
 }
 
+/* Phone card info section */
+.phonecard-info {
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: var(--radius-md);
+  padding: var(--space-20);
+  margin-bottom: var(--space-24);
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity var(--duration-normal) var(--ease-standard),
+    transform var(--duration-normal) var(--ease-standard);
+}
+
+.phonecard-info.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(135deg, var(--color-leaf-dark) 0%, var(--color-leaf-secondary) 100%);
+  color: white;
+  padding: var(--space-32) 0 var(--space-24);
+  margin-top: var(--space-32);
+  box-shadow: 0 -4px 20px rgba(34, 197, 94, 0.2);
+}
+
+.footer-content {
+  text-align: center;
+}
+
+.footer-title {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: white;
+  margin-bottom: var(--space-20);
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-16);
+  margin-bottom: var(--space-24);
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  font-size: var(--font-size-lg);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contact-icon {
+  width: 24px;
+  height: 24px;
+  color: rgba(255, 255, 255, 0.9);
+  flex-shrink: 0;
+}
+
+.contact-item a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.contact-item a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer-copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: var(--space-16);
+  margin-top: var(--space-16);
+}
+
+.footer-copyright p {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.7);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .banner {
     padding: var(--space-24) 0;
   }
-  
+
   .banner-title {
     font-size: var(--font-size-3xl);
   }
-  
+
   .banner-subtitle {
     font-size: var(--font-size-lg);
   }
-  
+
   .card__body {
     padding: var(--space-24);
   }
-  
+
   .account-item {
     flex-direction: column;
     align-items: flex-start;
     gap: var(--space-4);
   }
-  
+
   .account-value {
     text-align: left;
+  }
+
+  .footer {
+    padding: var(--space-24) 0 var(--space-16);
+  }
+
+  .footer-title {
+    font-size: var(--font-size-xl);
+  }
+
+  .contact-item {
+    font-size: var(--font-size-base);
   }
 }

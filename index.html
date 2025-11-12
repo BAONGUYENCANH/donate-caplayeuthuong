@@ -90,6 +90,11 @@
                                     <span class="radio-custom"></span>
                                     <span class="radio-text">Để hỗ trợ riêng bé "Tên bé - Mã số LCL"</span>
                                 </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="donationType" value="phonecard">
+                                    <span class="radio-custom"></span>
+                                    <span class="radio-text">Ủng hộ bằng mã thẻ cào điện thoại</span>
+                                </label>
                             </div>
                         </div>
 
@@ -104,6 +109,42 @@
                             </div>
                         </div>
 
+                        <div class="phonecard-info" id="phonecardInfo" style="display: none;">
+                            <div class="form-group">
+                                <label class="form-label" for="cardProvider">Nhà mạng:</label>
+                                <select id="cardProvider" class="form-control">
+                                    <option value="">-- Chọn nhà mạng --</option>
+                                    <option value="viettel">Viettel</option>
+                                    <option value="vinaphone">Vinaphone</option>
+                                    <option value="mobifone">Mobifone</option>
+                                    <option value="vietnamobile">Vietnamobile</option>
+                                    <option value="gmobile">Gmobile</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="cardValue">Mệnh giá:</label>
+                                <select id="cardValue" class="form-control">
+                                    <option value="">-- Chọn mệnh giá --</option>
+                                    <option value="10000">10.000 VNĐ</option>
+                                    <option value="20000">20.000 VNĐ</option>
+                                    <option value="30000">30.000 VNĐ</option>
+                                    <option value="50000">50.000 VNĐ</option>
+                                    <option value="100000">100.000 VNĐ</option>
+                                    <option value="200000">200.000 VNĐ</option>
+                                    <option value="300000">300.000 VNĐ</option>
+                                    <option value="500000">500.000 VNĐ</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="cardCode">Mã thẻ:</label>
+                                <input type="text" id="cardCode" class="form-control" placeholder="Nhập mã thẻ cào">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="cardSerial">Số serial:</label>
+                                <input type="text" id="cardSerial" class="form-control" placeholder="Nhập số serial">
+                            </div>
+                        </div>
+
                         <button class="btn btn--primary btn--full-width generate-qr-btn" id="generateQR">
                             <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
@@ -112,7 +153,7 @@
                                 <rect x="7" y="14" width="3" height="3"/>
                                 <rect x="14" y="14" width="3" height="3"/>
                             </svg>
-                            <span>Tạo mã QR chuyển khoản</span>
+                            <span id="btnText">Tạo mã QR chuyển khoản</span>
                         </button>
 
                         <div class="qr-section" id="qrSection" style="display: none;">
@@ -127,6 +168,40 @@
             </div>
         </div>
     </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-title">Liên hệ hỗ trợ</h3>
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        <span>Nguyễn Cảnh Bảo</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <a href="tel:0969891877">0969 891 877</a>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <a href="mailto:canhbao5757@gmail.com">canhbao5757@gmail.com</a>
+                    </div>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Cặp lá yêu thương. Tất cả quyền được bảo lưu.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
 
     <!-- Modal thông báo -->
     <div class="modal-overlay" id="modalOverlay" style="display: none;">
